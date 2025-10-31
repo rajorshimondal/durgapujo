@@ -1,0 +1,196 @@
+ body{
+            background-color: white;
+        }
+        #hero{
+            position: relative;
+            text-align: center;
+            margin-bottom: 25px;
+
+        }
+        #hero h1{
+            position: absolute;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 4vw;
+            margin-left: 35px;
+            margin-top: 80px;
+            font-style: italic;
+            color: aliceblue;
+        }
+
+        
+
+        #hero h3{
+            position: absolute;
+            margin-left: 40px;
+            margin-top: 120px;
+            font-style: italic;
+            color: aliceblue;
+            font-size: 4vw;
+        }
+        
+
+       
+
+
+        #hero img{
+            display: block;
+            width:100%;
+            height: auto;
+            border-radius: 10px 10px 0 0;
+        }
+        .main-container{
+            display: flex;
+            justify-content:center;
+            padding-top: 30px;
+        }
+        .text{
+            float: left;
+            padding: 10px;
+            margin-left: 25px;
+        }
+        .image{
+            float: right;
+            margin-right: 40px;
+        }
+
+        .schedule{
+           width: 100%;
+            
+        }
+        .text-center{
+            margin-top: 15px;
+            margin-bottom: 15px;
+        }
+        .card{
+            margin-top: 25px;
+        }
+        .donate{
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            justify-content: space-evenly;
+            }
+
+        .donate-text{
+            font-size: 20px;
+            line-height: 1.5;
+            margin-left: 0px;
+        }
+        .contacts{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .container-location{
+            display: flex;
+            gap: 25px;
+        }
+
+        #abt-img{
+            border-radius: 10px;
+        }
+
+        .row{
+            justify-content: space-evenly;
+        }
+
+        .about{
+            width: 80%;
+            margin-left: 80px;
+            padding-top: 25px;
+
+        }
+
+        .contacts{
+            display: block;
+            gap: 25px;
+        }
+
+        .book{
+            color: rgb(255, 255, 255);
+            background-color: rgb(224, 94, 8);
+            border: 0;
+            transition: 0.3s;
+        }
+
+        .book {
+            --bs-btn-color: #fff;
+            --bs-btn-bg: #0d6efd;
+            --bs-btn-border-color: #0d6efd;
+            --bs-btn-hover-color: #fff;
+            --bs-btn-hover-bg: #f70808;
+            --bs-btn-hover-border-color: #0a58ca;
+            --bs-btn-focus-shadow-rgb: 49, 132, 253;
+            --bs-btn-active-color : #fff;
+            --bs-btn-active-bg: #0a58ca;
+            --bs-btn-active-border-color: #0a53be;
+            --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+            --bs-btn-disabled-color: #fff;
+            --bs-btn-disabled-bg: #0d6efd;
+            --bs-btn-disabled-border-color: #0d6efd;
+        }
+        .subscribe{
+            color: rgb(255, 255, 255);
+            background-color: rgb(224, 94, 8);
+            border: 0;
+            transition: 0.3s;
+            --bs-btn-hover-bg: #f70808;
+        }
+
+        .form-signin{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            width: 100%;
+        }
+
+        .pricing{
+            color: rgb(255, 255, 255);
+            background-color: rgb(224, 94, 8);
+            border: 0;
+            transition: 0.3s;
+            --bs-btn-hover-bg: #f70808;
+        }
+        .ent{
+            color: #fff !important;
+            background-color: rgb(224 94 8) !important;
+            border-color: rgb(224, 94, 8);
+        }
+        
+        /* .border{
+           border-color: rgb(224, 94, 8);
+        } */
+        
+    
+        .free{
+            border-color: rgb(224, 94, 8); 
+            color:  rgb(224, 94, 8);
+           --bs-btn-hover-border-color: #ed470a;
+            --bs-btn-hover-bg:rgb(224, 94, 8);
+           ;
+        }
+
+        @media (max-width:480px){
+            #hero h1{
+                margin-top: 40px;
+                margin-left: 20px;
+            }
+           #hero h3{
+                margin-top: 60px;
+                margin-left: 20px;
+           }
+
+           .schedule tr th{
+                font-size: 2.5vw;
+           }
+           .schedule tr td{
+                font-size: 2.5vw;
+           }
+           
+           .location iframe{
+                width: 200px;
+                height: 200px;
+           }
+        }
